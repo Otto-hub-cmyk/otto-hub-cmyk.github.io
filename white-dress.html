@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="author" content="Sunday_810">
+  <meta name="description" content="弗洛洛白裙「彼岸余音」材质修复手记。同一位置的实机对照，记录如何配合调整底色和光照遮罩。">
+  <meta name="theme-color" content="#101821">
+  <title>白丝袜为什么进屋就泛青？ · 星期日展厅</title>
+  <link rel="icon" type="image/svg+xml" href="sunday.svg">
+  <link rel="stylesheet" href="gallery.css">
+  <link rel="stylesheet" href="notes.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body class="note-page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-head">
+  <a class="wordmark" href="index.html"><img src="sunday.svg" width="42" height="42" alt=""><span>星期日展厅</span></a>
+  <nav aria-label="主导航">
+    <a href="index.html">展厅</a>
+    <button data-open="library" aria-haspopup="dialog">作品目录</button>
+    <button data-open="about" aria-haspopup="dialog">关于</button>
+    <span class="head-split" aria-hidden="true"></span>
+    <button class="icon full" type="button" aria-label="进入全屏" title="进入全屏" hidden>
+      <svg class="enter" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg>
+      <svg class="leave" aria-hidden="true"><path d="M4 9h5V4M20 9h-5V4M9 20v-5H4M15 20v-5h5"/></svg>
+    </button>
+  </nav>
+</header>
+<main id="main">
+<article>
+  <div class="note-top">
+    <a class="return-link" href="index.html">
+      <svg aria-hidden="true" viewBox="0 0 30 16"><path d="M29 8H1m7 6L1 8l7-6"/></svg>
+      彼岸余音
+    </a>
+    <div class="rubric">创作手记　 /　 鸣潮 · 弗洛洛</div>
+    <h1>白丝袜为什么进屋就泛青？</h1>
+    <div class="note-meta"><span>Sunday_810</span><i></i><time datetime="2026-12-14">2026.12.14</time></div>
+  </div>
+  <section class="comparison" aria-label="室内实机对照">
+    <div class="pair-head">
+      <h2>同一处室内，两版丝袜</h2>
+      <label class="mark-toggle"><input id="marks" type="checkbox"><i aria-hidden="true"></i>显示取色框</label>
+    </div>
+    <div class="photos">
+      <figure>
+        <button class="shot" data-art="before.png" data-name="修复前 · 室内" data-caption="浅色裙面仍是暖色，两侧小腿的亮面与暗面却都偏青。" aria-label="放大修复前的室内截图" aria-haspopup="dialog">
+          <span class="original-photo" style="aspect-ratio:596/400">
+            <img src="before.png" width="596" height="400" alt="修复前，暖色裙摆和青色丝袜对比明显。">
+            <span class="sample" style="--x:242;--y:85;--w:10;--h:11"></span>
+            <span class="sample" style="--x:325;--y:182;--w:12;--h:44"></span>
+            <span class="sample" style="--x:315;--y:193;--w:3;--h:18"></span>
+          </span>
+          <span class="photo-label">修复前</span>
+        </button>
+        <figcaption class="swatchset">
+          <span><i style="--chip:#B49E8F"></i>裙面<code>#B49E8F</code></span>
+          <span><i style="--chip:#7A908F"></i>小腿亮面<code>#7A908F</code></span>
+          <span><i style="--chip:#606C68"></i>小腿暗面<code>#606C68</code></span>
+        </figcaption>
+      </figure>
+      <figure>
+        <button class="shot" data-art="after.png" data-name="修复后 · 室内" data-caption="两处都变回暖灰色。小腿比裙面略暗，明暗关系仍然清楚。" aria-label="放大修复后的室内截图" aria-haspopup="dialog">
+          <span class="original-photo" style="aspect-ratio:418/342">
+            <img src="after.png" width="418" height="342" alt="修复后，丝袜和裙面都是暖灰色，小腿上的阴影依然清晰。">
+            <span class="sample" style="--x:171;--y:68;--w:10;--h:11"></span>
+            <span class="sample" style="--x:248;--y:146;--w:8;--h:33"></span>
+            <span class="sample" style="--x:236;--y:157;--w:3;--h:9"></span>
+          </span>
+          <span class="photo-label">修复后</span>
+        </button>
+        <figcaption class="swatchset">
+          <span><i style="--chip:#B59E8E"></i>裙面<code>#B59E8E</code></span>
+          <span><i style="--chip:#A48E81"></i>小腿亮面<code>#A48E81</code></span>
+          <span><i style="--chip:#7C675A"></i>小腿暗面<code>#7C675A</code></span>
+        </figcaption>
+      </figure>
+    </div>
+    <p class="aside">点击图片可放大。两张实机截图来自同一地点，机位和站姿略有不同。色块取自裙面的浅色区域与画面右侧的小腿，分别取框内红、绿、蓝三个通道的中位数。</p>
+  </section>
+  <div class="text-column">
+    <p class="lead">最初给弗洛洛的白裙配上丝袜，是想让膝盖偶尔穿过裙摆时，露出来的那一小块颜色别那么显眼。阳光下看，两层白色已经很接近。进屋之后，小腿却变成了青灰色。</p>
+    <figure class="sun">
+      <button class="shot" data-art="outdoor.png" data-name="修复前 · 阳光下" data-caption="旧版的青蓝补色在阳光下与白裙很接近。只看这一处，很容易错过室内的色差。" aria-label="放大修复前的阳光截图" aria-haspopup="dialog"><img src="outdoor.png" width="308" height="287" loading="lazy" alt="旧版在阳光下，白裙与白丝袜呈现相似的暖色。"></button>
+      <figcaption>修复前 · 阳光下</figcaption>
+    </figure>
+    <h2><em>01</em>先在同一帧里找参照</h2>
+    <p>回看室内截图，裙子和鞋子仍然偏暖，只有小腿的亮面和暗面一起泛青。这给了我一个判断的办法。把同一张图里<strong>小腿亮面的 RGB 减去裙面的 RGB</strong>，看三项差值有没有明显偏向某一种颜色。</p>
+    <p>修复前，红色通道少了 58，蓝色却与裙面一样多。修复后，三个通道都略低于裙面，小腿仍然更暗，色调却跟裙子合在了一起。</p>
+    <figure class="delta">
+      <table>
+        <caption>小腿亮面相对裙面的 RGB 差值</caption>
+        <thead><tr><th scope="col">实机画面</th><th scope="col">R · 红</th><th scope="col">G · 绿</th><th scope="col">B · 蓝</th></tr></thead>
+        <tbody><tr><th scope="row">修复前</th><td>−58</td><td>−14</td><td>0</td></tr>
+        <tr><th scope="row">修复后</th><td>−17</td><td>−16</td><td>−13</td></tr></tbody>
+      </table>
+      <figcaption>前后两张图的裙面取样值分别为 180 / 158 / 143 和 181 / 158 / 142，三项各自最多相差 1。</figcaption>
+    </figure>
+    <h2><em>02</em>两块白色，两套光照参数</h2>
+    <p>丝袜画在身体贴图（mer 3）上，保留了原来的皮肤光照遮罩。旧版为了抵消腿部的粉色，又把丝袜底色往青蓝调。这个补偿在阳光里恰好合适，换了光线就容易露出色偏。</p>
+    <p>这次我和 GPT 从主裙面（mer 4）取了一大片布料。用中位数确定暖灰白底色，减小金线和刺绣对结果的影响，再取这块布料对应的光照遮罩值。</p>
+    <figure class="parameters">
+      <table>
+        <caption>小腿区域的贴图输入</caption>
+        <thead><tr><th scope="col">参数</th><th scope="col">修复前</th><th scope="col">修复后</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">底色 <small>sRGB</small></th><td><i style="--chip:#A0C6D5"></i>#A0C6D5</td><td><i style="--chip:#D2C9C4"></i>#D2C9C4</td></tr>
+        <tr><th scope="row">遮罩 <small>RGBA</small></th><td>255 / 103 / 0 / 255</td><td>0 / 51 / 0 / 255</td></tr>
+        </tbody>
+      </table>
+      <figcaption>这些是打光前的贴图数据。遮罩值仅适用于这套白裙，换角色时需要从相应的目标面料重新取样。</figcaption>
+    </figure>
+    <h2><em>03</em>给下一次改色留几句提醒</h2>
+    <ol>
+      <li><strong>先备份，确认选区。</strong>腿和脚共用贴图，要对照模型的 UV 展开图，给袜口、脚踝和其他皮肤留出采样边界。</li>
+      <li><strong>把颜色和光照配套处理。</strong>只在丝袜区域替换底色和布料遮罩。颜色图按 sRGB 保存，光照图沿用线性 BC7。保留局部明暗、两张图的 Alpha 和原法线。</li>
+      <li><strong>换场景，再看动作。</strong>回室内比较冷暖，到阳光下查偏粉、过亮和脚踝色线。最后跑几步，看看膝盖偶尔穿过裙摆时是否显眼。</li>
+    </ol>
+    <p class="conclusion">这次实机对照确认了室内偏青的改善。底色和遮罩一起调整，无法单独判断两者各自的贡献。模型、骨骼、权重和碰撞都没有改动，穿模仍可能发生。</p>
+    <aside class="takeaway">
+      <h2>保存这篇手记</h2>
+      <div><a download="弗洛洛白裙-丝袜偏色修复手记.pdf" href="color-note.pdf">下载 PDF <span>↓</span></a>
+      <a download="弗洛洛白裙-丝袜偏色修复手记-长图.png" href="color-note.png">保存长图 <span>↓</span></a></div>
+    </aside>
+    <p class="credits">设计记录　Sunday_810<br>原白裙 Mod　bili素素labr<br>实机截图由玩家提供</p>
+  </div>
+</article>
+</main>
+<footer class="note-bottom">
+  <a class="return-link" href="index.html"><svg aria-hidden="true" viewBox="0 0 30 16"><path d="M29 8H1m7 6L1 8l7-6"/></svg> 回到展厅</a>
+  <a href="#main">返回文首 ↑</a>
+</footer>
+<div id="panels"></div>
+</body></html>
