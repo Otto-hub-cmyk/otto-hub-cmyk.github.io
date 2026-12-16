@@ -51,7 +51,7 @@
    const cover=append(row,'a','',work.page);cover.className='list-cover';
    const img=append(cover,'img');img.alt=work.title;img.loading='lazy';img.src=work.cover;
    const block=append(row,'div');
-   append(block,'small',work.category+'　/　'+work.date.replaceAll('-','.'));
+   append(block,'small',work.category+'　/　'+(work.platform||work.date.replaceAll('-','.')));
    const title=append(block,'h3');
    append(title,'a',work.title,work.page);
    append(block,'p',work.subject);

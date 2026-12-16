@@ -1,0 +1,83 @@
+/* 第二件作品沿用展厅的字标、主色与图版查看器。 */
+.hydro{--max:1450px;--note:#cbd7d6;--grid:#9fc7c6;position:relative;background:#101b24;color:var(--ink)}
+.hydro::before{content:"";position:absolute;inset:0 0 auto;height:100svh;z-index:0;pointer-events:none;background:radial-gradient(ellipse 62% 72% at 72% 42%,#21505478,transparent 76%),radial-gradient(ellipse 33% 52% at 4% 22%,#45504c38,transparent 92%)}
+.hydro .site-head,.hydro main,.river-footer{max-width:var(--max);position:relative;margin-inline:auto;padding-inline:var(--pad)}
+.hydro .site-head{min-height:clamp(80px,11svh,112px)}
+.hydro .site-head:after{content:"";position:absolute;bottom:0;left:var(--pad);right:var(--pad);border-top:1px solid var(--keyline)}
+.river-spread{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);align-items:center;gap:1.2%;padding-block:clamp(60px,8svh,110px);min-height:min(770px,83svh)}
+.river-index{display:flex;align-items:center;color:var(--gold);gap:16px;letter-spacing:.17em;font-size:13px}
+.river-index span{font:normal 23px var(--latin);letter-spacing:.03em}
+.river-index i{display:inline-block;height:1px;width:44px;background:var(--gold-line)}
+.river-intro h1{margin-block:clamp(22px,2.7vw,37px) clamp(20px,2.35vw,35px);font:500 clamp(38px,4.32vw,64px)/1.35 var(--serif);letter-spacing:.05em;white-space:nowrap}
+.river-lead{font:500 clamp(16px,1.55vw,23px)/1.7 var(--serif);color:#e7ddc7}
+.river-description{max-width:27em;color:var(--note);font-size:clamp(14px,1.16vw,17px);line-height:2.05;margin-top:17px;letter-spacing:.03em;text-align:justify}
+.river-links{display:flex;align-items:center;gap:clamp(24px,3vw,44px);margin:clamp(24px,3.1vw,42px) 0 21px;font-size:15px;letter-spacing:.07em}
+.river-links a{display:inline-flex;align-items:center;justify-content:center;min-height:46px}
+.river-links a:first-child{border:1px solid var(--gold-line);padding:0 23px;gap:16px;color:var(--gold);transition:.2s}
+.river-links a:first-child:hover{background:#dcbf9212;border-color:var(--gold)}
+.river-links a:last-child{border-bottom:1px solid var(--keyline)}
+.river-links a:last-child:hover{border-color:var(--gold);color:var(--gold)}
+.availability{color:#a7b9bd;font-size:12px;display:flex;align-items:center;gap:13px}
+.availability span{height:11px;width:1px;background:var(--keyline)}
+.river-figure{width:100%;justify-self:center}
+.river-figure img{display:block;width:100%;height:auto}
+.river-figure figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px 15px;font:13px/1.8 var(--body);color:var(--grid);margin:9px 9.9% 0 11%}
+.river-figure figcaption span{color:#acbabe}
+.plates{padding-top:clamp(40px,6vw,90px);border-block:1px solid var(--keyline)}
+.plate-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:13px}
+.plates h2,.field-note h2{font:500 clamp(30px,3.2vw,46px)/1.5 var(--serif);letter-spacing:.07em}
+.plate-head p{font-size:14px;color:#adbdbe}
+.plate{display:grid;grid-template-columns:1fr 2.25fr;align-items:center;gap:7%;border-top:1px solid var(--keyline);padding-block:clamp(48px,6vw,92px)}
+.plate:first-of-type{border-top:0;padding-top:clamp(28px,3.7vw,54px)}
+.plate figcaption span{display:inline-block;font:italic 22px/1 var(--latin);color:var(--gold)}
+.plate h3{margin:13px 0 16px;font:500 clamp(21px,2.1vw,33px)/1.5 var(--serif);letter-spacing:.07em}
+.plate figcaption p{line-height:2.1;font-size:clamp(14px,1.2vw,17px);color:var(--note);text-align:justify}
+.plate-frame{width:100%;cursor:zoom-in;background:#f1f5f3;box-shadow:0 15px 60px #070f145c;border-radius:3px;overflow:hidden;position:relative}
+.plate-frame img{width:100%;height:auto;display:block}
+.plate-frame::after{content:"＋";position:absolute;bottom:13px;right:13px;display:grid;place-items:center;font-size:23px;color:var(--ink);background:#0e2436cf;width:40px;height:40px;border-radius:50%;opacity:0;transition:opacity .2s}
+.plate-frame:hover:after,.plate-frame:focus-visible:after{opacity:1}
+.field-note{max-width:42em;margin-inline:auto;padding-block:clamp(70px,9vw,138px)}
+.field-note h2{margin-block:26px 38px;font-size:clamp(25px,2.65vw,39px);text-wrap:balance}
+.field-note p{font-size:clamp(16px,1.38vw,19px);line-height:2.2;letter-spacing:.035em;color:var(--note);margin-top:1.5em;text-align:justify}
+.river-footer{display:flex;justify-content:space-between;align-items:center;min-height:112px;font-size:14px;letter-spacing:.06em;color:var(--gold)}
+.river-footer::before{content:"";position:absolute;left:var(--pad);right:var(--pad);top:0;border-top:1px solid var(--keyline)}
+.river-footer a,.river-footer button{padding-block:12px}
+.river-footer a:hover,.river-footer button:hover{text-decoration:underline;text-underline-offset:6px}
+@media(max-width:980px){
+ .river-spread{padding-block:55px;min-height:0}
+ .river-description{font-size:14px;line-height:1.9}
+ .river-lead{font-size:16px}
+ .river-figure figcaption{font-size:12px}
+ .plate{gap:5%;grid-template-columns:1fr 2fr}
+}
+@media(max-width:805px){
+ .river-spread{display:flex;flex-direction:column;align-items:stretch;gap:46px;max-width:628px;margin:auto;padding-block:60px}
+ .river-intro h1{font-size:clamp(34px,8.5vw,55px);margin:18px 0 22px;white-space:normal}
+ .river-lead{font-size:clamp(15px,3.7vw,22px)}
+ .river-description{max-width:none;font-size:16px;margin-top:12px}
+ .river-figure figcaption{margin-inline:6%;justify-content:center}
+ .plate-head{display:block}
+ .plate-head p{margin:10px 0}
+ .plate{display:block;padding:45px 0}
+ .plate h3{display:inline-block;margin:0 0 12px 16px}
+ .plate figcaption p{font-size:15px;margin-bottom:22px;line-height:1.95}
+ .field-note h2{margin:20px 0 24px}
+ .river-footer{min-height:89px;font-size:13px}
+}
+@media(max-width:570px){
+ .hydro .site-head{min-height:64px}
+ .river-spread{padding:42px 0 34px;gap:35px}
+ .river-index{font-size:12px;gap:11px}
+ .river-index span{font-size:18px}
+ .river-description{font-size:14px}
+ .river-figure{width:calc(100% + 16px);margin-inline:-8px}
+ .river-figure figcaption{display:block;margin-top:5px;text-align:center;line-height:1.85}
+ .river-figure figcaption span{display:block;margin:0}
+ .river-links{font-size:14px;gap:23px;margin:23px 0 17px}
+ .river-links a:first-child{padding:0 16px;gap:13px}
+ .availability{font-size:11px;gap:9px}
+ .plate-head p{font-size:13px}
+ .plate figcaption p{font-size:14px}
+ .field-note p{font-size:15px;line-height:2.08}
+ .river-footer{font-size:12px}
+}

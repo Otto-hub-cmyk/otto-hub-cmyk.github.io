@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101b24">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="水文定线工作台，面向测站整编人员的 Windows 离线软件。通过模拟测流记录，看一次选线、修线和复核。">
+  <title>水文定线工作台 · 星期日展厅</title>
+  <link rel="icon" type="image/svg+xml" href="sunday.svg">
+  <link rel="stylesheet" href="gallery.css">
+  <link rel="stylesheet" href="hydro.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body class="hydro">
+<a class="skip" href="#main">跳到作品内容</a>
+<header class="site-head">
+  <a class="wordmark" href="index.html"><img src="sunday.svg" width="42" height="42" alt=""><span>星期日展厅</span></a>
+  <nav aria-label="主导航">
+    <a href="index.html">展厅</a>
+    <button type="button" data-open="library" aria-haspopup="dialog">作品目录</button>
+    <button type="button" data-open="about" aria-haspopup="dialog">关于</button>
+  </nav>
+</header>
+<main id="main">
+  <section class="river-spread" aria-labelledby="title">
+    <div class="river-intro">
+      <div class="river-index"><span>02</span><i></i>工程软件</div>
+      <h1 id="title">水文定线工作台</h1>
+      <p class="river-lead">同一个水位，能查到两个不同的流量吗？</p>
+      <p class="river-description">把测站一年的测流记录铺到坐标纸上，每一个点都代表一次测量。哪些点可以共用一条线，哪些需要另找依据，整编人员可以在这里逐一核对。</p>
+      <div class="river-links">
+        <a href="#screens">查看工作台 <span aria-hidden="true">↓</span></a>
+        <a href="#note">读开发手记</a>
+      </div>
+      <p class="availability">Windows 离线桌面软件<span></span>仅作展示，暂不开放下载</p>
+    </div>
+    <figure class="river-figure">
+      <img src="hydro-cover.svg" width="760" height="566" alt="水位 Z 为纵轴、流量 Q 为横轴。图中的水平虚线先后与两条不同的关系线相交。">
+      <figcaption>28 次模拟测流 <span>沿水平虚线看，两个交点对应不同的流量。</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="plates" id="screens" aria-labelledby="screen-title">
+    <div class="plate-head">
+      <h2 id="screen-title">工作台实景</h2>
+      <p>演示使用模拟数据。点开画面可以放大查看。</p>
+    </div>
+    <figure class="plate">
+      <figcaption><span>01</span><h3>先看点群</h3><p>将 Excel 测次导入坐标纸。可以自己圈选，也可以比较软件推荐的分组。这里的 28 次测流分成了两组，每组 14 次。</p></figcaption>
+      <button type="button" class="plate-frame" aria-haspopup="dialog" data-art="hydro-selection.png" data-name="比较两条关系线" data-caption="模拟测站 · 实线表示基本段，虚线是供复核的高低水试延。">
+        <img loading="lazy" src="hydro-selection.png" width="1200" height="745" alt="智能定线窗口，两条关系线同图比较，右侧列出样本数、偏差和检验结果">
+      </button>
+    </figure>
+    <figure class="plate">
+      <figcaption><span>02</span><h3>只盯住一条线</h3><p>选中 2 号线，另一条线就淡下去。拖动端点，或用方向键一点点调整，同时观察右边的检验数值。</p></figcaption>
+      <button type="button" class="plate-frame" aria-haspopup="dialog" data-art="hydro-workspace.png" data-name="聚焦修线" data-caption="模拟测站 · 绿色菱形是基本段端点。圈出的测次与当前线关联。">
+        <img loading="lazy" src="hydro-workspace.png" width="1380" height="830" alt="主画布聚焦 2 号线，另一条线变浅，当前曲线的检验随调整更新">
+      </button>
+    </figure>
+    <figure class="plate">
+      <figcaption><span>03</span><h3>把原线放回来</h3><p>换一组模拟测次。补进 8 号点后，把新线和旧线放在一起。既看这个点偏了多少，也看原来的七次测流能否经得起复验。</p></figcaption>
+      <button type="button" class="plate-frame" aria-haspopup="dialog" data-art="hydro-review.png" data-name="补点前后对照" data-caption="补点练习 · 灰虚线为原线，绿色为补点后，菱形是新加入的测次。当前样本不足以完成全部检验。">
+        <img loading="lazy" src="hydro-review.png" width="1098" height="670" alt="补入测次的前后对照图，右侧列出新旧两组的偏差、形态变化和样本不足提示">
+      </button>
+    </figure>
+  </section>
+  <article id="note" class="field-note">
+    <div class="river-index">开发手记<i></i>水文定线</div>
+    <h2>离得近，就该在同一条线上吗？</h2>
+    <p>最开始，我关心的是一张图能少画几条线。后来和测站的技术人员一起看图，讨论得最多的，反而是那些看着就差一点、却一直没放进线里的测次。</p>
+    <p>要接纳这样一个点，试着把曲线往它那边挪一点。屏幕上看起来几乎没动，原来贴在曲线旁边的几个点，偏差却可能一起变大。要判断这次调整值不值得，光盯着刚补进来的点就不够了。</p>
+    <p>所以，工作台会把原线留下来。新旧两幅结果可以切换，原来的测次也要在新线上再查一遍。遇到解释不了的变化，就标出来，让了解河段的人带着测流时间、当时的水位过程和现场记录回来看。</p>
+    <p>最后交出去的有关系图、有检验表。工程里还留着更重要的东西——当时选了哪些测次，哪些地方改过，哪些疑问还没有答案。</p>
+  </article>
+</main>
+<footer class="river-footer"><a href="index.html"><span aria-hidden="true">←</span> 上一件 · 彼岸余音</a><button type="button" data-open="library" aria-haspopup="dialog">浏览作品目录</button></footer>
+<div id="panels"></div>
+</body>
+</html>
